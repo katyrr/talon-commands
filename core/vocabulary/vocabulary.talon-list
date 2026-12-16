@@ -20,8 +20,17 @@ EG: "e.g. "
 Hi there: Hi there,
 IE: "i.e. "
 see also: see
+see also fig: see fig \ref{}
 duty to: due to
 num
+why axis: y-axis
+ex axis: x-axis
+Zed axis: z-axis
+mum
+iCloud
+viva
+vivas
+Le tach: latex
 
 
 # command line
@@ -34,24 +43,27 @@ git pull overleaf: git pull overleaf main
 git pull origin: git pull origin main
 git push overleaf: git push overleaf main
 git push origin: git push origin main
+commit feat: "feat: "
 
 # latex
-frack: \frac
-squirt: \sqrt
-alpha: \alpha
-beta: \beta
-sigma: \sigma
-theta: \theta
-feta: \theta
-gamma: \gamma
-lambda: \lambda
-pi: \pi
-math cal: \mathcal
-text: \text
-space out: \space
+bash frack: \frac
+bash squirt: \sqrt
+bash alpha: \alpha
+bash beta: \beta
+bash sigma: \sigma
+bash theta: \theta
+bash feta: \theta
+bash gamma: \gamma
+bash lambda: \lambda
+bash pi: \pi
+bash math cal: \mathcal
+bash text: \text
+bash space out: \space
 bash a proxy: \approx
 text width
-ki squared: \chi^2
+bash ki squared: \chi^2
+bash new: \nu
+bash moo: \mu
 
 # uni
 Seb
@@ -62,18 +74,32 @@ KE
 s child: Schwarzschild
 RM
 bay statistics: Bayesian statistics
+bay inference: Bayesian inference
 bay theorem: Bayes theorem
+arcsec
 AGN
+ex ray: x-ray
+accretion disc
 BLR
+mid plane: mid-plane
+mid planes: mid-planes
 NLR
 broad line region: BLR
 virial 
 me average: mean
 safer galaxy: Seyfert galaxy
 safer galaxies: Seyfert galaxies
+ki squared: chi2
+gridding
+
 
 # coding
 de string: docstring
+de strings: docstrings
+dock strings: docstrings
+dock string: docstring
+dog string: docstring
+dog strings: docstrings
 tuple
 era bar: error bar
 araba: error bar
@@ -82,6 +108,10 @@ PLT: plt.
 stud of: stdv
 num py: np.
 long num py: numpy
+type hints
 jan from text: genfromtxt
 numpy some: np.sum
+
+# Fun
+food lan: Fòdlan
 

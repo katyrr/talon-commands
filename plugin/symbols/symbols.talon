@@ -1,6 +1,8 @@
 new line: "\n"
 double dash: "--"
-triple quote: "'''"
+triple post: "'''"
+triple double: '"""'
+equation: " = "
 link: "_"
 triple grave | triple back tick: "```"
 dot dot | dotdot: ".."
